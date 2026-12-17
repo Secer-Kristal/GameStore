@@ -22,11 +22,10 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             GameStoreTheme {
-                Scaffold() {
-                    GameStoreNavigation()
-                }
+                GameStoreNavigation()
             }
         }
+
     }
 }
 
